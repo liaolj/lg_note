@@ -1,0 +1,19 @@
+{
+  "name": "灵感笔记",
+  "appid": "",
+  "description": "记录灵感的 uni-app 小程序",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": true,
+  "app-plus": {
+    "distribute": {
+      "android": {
+        "permissions": [
+          "android.permission.RECORD_AUDIO",
+          "android.permission.WRITE_EXTERNAL_STORAGE",
+          "android.permission.READ_EXTERNAL_STORAGE"
+        ]
+      }
+    }
+  }
+}
